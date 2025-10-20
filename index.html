@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM Manipulation Playground - Week 6 Deliverable</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/dom-playground.js" defer></script>
+</head>
+<body>
+    <header class="learning-header">
+        <div class="container">
+            <h1>DOM Manipulation Playground</h1>
+            <p class="subtitle">Demonstrating Document Object Model, Selectors, Events & Callback Functions</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- DOM Selectors Section -->
+        <section class="concept-section">
+            <div class="concept-card">
+                <h2>DOM Selectors</h2>
+                <div class="concept-explanation">
+                    <p>DOM Selectors help you find and select HTML elements. Common methods include:</p>
+                    <ul>
+                        <li><code>getElementById()</code> - Select by ID</li>
+                        <li><code>querySelector()</code> - Select first matching element</li>
+                        <li><code>querySelectorAll()</code> - Select all matching elements</li>
+                        <li><code>getElementsByClassName()</code> - Select by class name</li>
+                    </ul>
+                </div>
+                <div class="code-demo">
+                    <div class="interactive-area" id="selectors-demo">
+                        <div class="demo-element item" id="special-item">Special Item (ID)</div>
+                        <div class="demo-element item">Regular Item 1</div>
+                        <div class="demo-element item">Regular Item 2</div>
+                        <div class="demo-element item highlight">Highlighted Item</div>
+                    </div>
+                    <div class="button-group">
+                        <button onclick="selectById()" class="demo-btn">Select by ID</button>
+                        <button onclick="selectByClass()" class="demo-btn">Select by Class</button>
+                        <button onclick="selectByQuery()" class="demo-btn">Select by Query</button>
+                        <button onclick="selectAllItems()" class="demo-btn">Select All Items</button>
+                    </div>
+                    <div id="selectors-output" class="output"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- DOM Manipulation Section -->
+        <section class="concept-section">
+            <div class="concept-card">
+                <h2>DOM Manipulation</h2>
+                <div class="concept-explanation">
+                    <p>Manipulate HTML elements by changing content, styles, attributes, and structure.</p>
+                </div>
+                <div class="code-demo">
+                    <div class="interactive-area" id="manipulation-demo">
+                        <div id="target-element" class="demo-box">Original Content</div>
+                    </div>
+                    <div class="button-group">
+                        <button onclick="changeContent()" class="demo-btn">Change Content</button>
+                        <button onclick="changeStyle()" class="demo-btn">Change Style</button>
+                        <button onclick="addNewElement()" class="demo-btn">Add Element</button>
+                        <button onclick="removeElement()" class="demo-btn">Remove Element</button>
+                        <button onclick="resetManipulation()" class="demo-btn">Reset</button>
+                    </div>
+                    <div id="manipulation-output" class="output"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- DOM Events Section -->
+        <section class="concept-section">
+            <div class="concept-card">
+                <h2>DOM Events</h2>
+                <div class="concept-explanation">
+                    <p>Events are actions that occur in the browser. We can listen for these events and execute code in response.</p>
+                </div>
+                <div class="code-demo">
+                    <div class="interactive-area" id="events-demo">
+                        <div id="click-area" class="clickable-box">Click Me!</div>
+                        <input type="text" id="keyboard-input" placeholder="Type something...">
+                        <div id="mouse-area" class="hover-box">Hover Over Me</div>
+                    </div>
+                    <div class="event-stats">
+                        <p>Click Count: <span id="click-count">0</span></p>
+                        <p>Last Key: <span id="last-key">None</span></p>
+                        <p>Mouse Status: <span id="mouse-status">Out</span></p>
+                    </div>
+                    <div id="events-output" class="output"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Callback Functions Section -->
+        <section class="concept-section">
+            <div class="concept-card">
+                <h2>Callback Functions</h2>
+                <div class="concept-explanation">
+                    <p>Callback functions are functions passed as arguments to other functions and executed later.</p>
+                </div>
+                <div class="code-demo">
+                    <div class="interactive-area" id="callbacks-demo">
+                        <div class="process-box" id="process-1">Step 1</div>
+                        <div class="process-box" id="process-2">Step 2</div>
+                        <div class="process-box" id="process-3">Step 3</div>
+                    </div>
+                    <div class="button-group">
+                        <button onclick="startProcess()" class="demo-btn">Start Process</button>
+                        <button onclick="simulateAsync()" class="demo-btn">Simulate Async</button>
+                        <button onclick="chainCallbacks()" class="demo-btn">Chain Callbacks</button>
+                    </div>
+                    <div id="callbacks-output" class="output"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Interactive Form Section -->
+        <section class="concept-section">
+            <div class="concept-card">
+                <h2>Interactive Form (All Concepts Combined)</h2>
+                <div class="concept-explanation">
+                    <p>A practical example combining DOM selectors, manipulation, events, and callbacks.</p>
+                </div>
+                <div class="code-demo">
+                    <form id="user-form" class="interactive-form">
+                        <div class="form-group">
+                            <label for="username">Username:</label>
+                            <input type="text" id="username" placeholder="Enter username">
+                            <span id="username-feedback" class="feedback"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email:</label>
+                            <input type="email" id="email" placeholder="Enter email">
+                            <span id="email-feedback" class="feedback"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="color">Favorite Color:</label>
+                            <input type="color" id="color" value="#667eea">
+                        </div>
+                        <button type="submit" class="demo-btn">Submit Form</button>
+                    </form>
+                    <div id="form-output" class="output"></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="learning-footer">
+        <p>&copy; <script>document.write(new Date().getFullYear());</script> Ibrahim Shuaibu Isa. All rights reserved.</p>
+    </footer>
+</body>
+</html>
